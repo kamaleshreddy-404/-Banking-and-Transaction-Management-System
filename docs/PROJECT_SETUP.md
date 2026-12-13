@@ -119,11 +119,11 @@ Ensure you have the following installed on your machine:
 
 | Role | Name | Email | Password | Pre-Seeded Accounts |
 |---|---|---|---|---|
-| **ADMIN** | Super Admin | `admin@fincore.demo` | `Admin@12345` | Administrative Master Account |
-| **CUSTOMER** | Aarav Sharma | `aarav.sharma@fincore.demo` | `Password@123` | `FC10010001` (Savings: ₹45,250.00)<br>`FC10010002` (Current: ₹1,12,000.00) |
-| **CUSTOMER** | Diya Patel | `diya.patel@fincore.demo` | `Password@123` | `FC10020001` (Savings: ₹28,400.00) |
-| **CUSTOMER** | Vikram Malhotra | `vikram.malhotra@fincore.demo` | `Password@123` | `FC10030001` (Current: ₹2,35,000.00) |
-| **CUSTOMER** | Rohan Mehra | `rohan.mehra@fincore.demo` | `Password@123` | `FC10050001` (Savings: ₹6,500.00 - FROZEN) |
+| **ADMIN** | System Administrator | `admin@fincore.demo` | `Password@123` | Administrative Master Account |
+| **CUSTOMER** | Aarav Sharma | `aarav.sharma@fincore.demo` | `Password@123` | `ACC1000000001` (Savings: ₹97,500.00)<br>`ACC1000000002` (Current: ₹1,50,000.00) |
+| **CUSTOMER** | Priya Patel | `priya.patel@fincore.demo` | `Password@123` | `ACC1000000003` (Savings: ₹70,000.00)<br>`ACC1000000004` (Salary: ₹1,00,000.00) |
+| **CUSTOMER** | Vikram Singh | `vikram.singh@fincore.demo` | `Password@123` | `ACC1000000007` (Current: ₹1,20,000.00) |
+| **CUSTOMER** | Rohit Verma | `rohit.verma@fincore.demo` | `Password@123` | `ACC1000000005` (Savings: ₹50,000.00) |
 
 ---
 

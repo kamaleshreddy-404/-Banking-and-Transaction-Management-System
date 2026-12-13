@@ -68,7 +68,7 @@
             "header": [{ "key": "Content-Type", "value": "application/json" }],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"email\": \"admin@fincore.demo\",\n  \"password\": \"Admin@12345\"\n}"
+              "raw": "{\n  \"email\": \"admin@fincore.demo\",\n  \"password\": \"Password@123\"\n}"
             },
             "url": { "raw": "{{baseUrl}}/auth/login", "host": ["{{baseUrl}}"], "path": ["auth", "login"] }
           }
@@ -148,7 +148,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"sourceAccountId\": 1,\n  \"destinationAccountNumber\": \"FC10020001\",\n  \"amount\": 1500.00,\n  \"currencyCode\": \"INR\",\n  \"description\": \"Simulated inter-account transfer\"\n}"
+              "raw": "{\n  \"sourceAccountId\": 1,\n  \"destinationAccountNumber\": \"ACC1000000003\",\n  \"amount\": 1500.00,\n  \"currencyCode\": \"INR\",\n  \"description\": \"Simulated inter-account transfer\"\n}"
             },
             "url": { "raw": "{{baseUrl}}/transfers", "host": ["{{baseUrl}}"], "path": ["transfers"] }
           }
@@ -213,7 +213,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"beneficiaryName\": \"Diya Patel\",\n  \"beneficiaryAccountNumber\": \"FC10020001\",\n  \"nickname\": \"Sister\"\n}"
+              "raw": "{\n  \"beneficiaryName\": \"Priya Patel\",\n  \"beneficiaryAccountNumber\": \"ACC1000000003\",\n  \"nickname\": \"Priya Personal\"\n}"
             },
             "url": { "raw": "{{baseUrl}}/beneficiaries", "host": ["{{baseUrl}}"], "path": ["beneficiaries"] }
           }

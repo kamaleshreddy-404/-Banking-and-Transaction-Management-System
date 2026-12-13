@@ -262,7 +262,7 @@ const BeneficiariesPage = () => {
               id="beneficiaryAccountNumber"
               type="text"
               className="form-control"
-              placeholder="e.g. FC10020001"
+              placeholder="e.g. ACC1000000003"
               value={formData.beneficiaryAccountNumber}
               onChange={(e) => setFormData({ ...formData, beneficiaryAccountNumber: e.target.value })}
               required

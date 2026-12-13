@@ -1,15 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <!-- Rounded Brand Shield -->
-  <rect width="64" height="64" rx="14" fill="#10213A" />
-  <!-- Geometric 'F' Pathway -->
-  <path d="M22 14 H46 V22 H30 C27.5 22 26 23.5 26 26 V29 H42 V36 H26 V50 H18 V18 C18 15.8 19.8 14 22 14 Z" fill="url(#favGrad)" />
-  <!-- Connected Transaction Nodes -->
-  <circle cx="46" cy="18" r="4.5" fill="#14B8A6" />
-  <circle cx="42" cy="32.5" r="4" fill="#38BDF8" />
   <defs>
-    <linearGradient id="favGrad" x1="18" y1="14" x2="48" y2="48" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#2563EB" />
+    <linearGradient id="favBg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B192E" />
+      <stop offset="100%" stop-color="#1B3A6B" />
+    </linearGradient>
+    <linearGradient id="favFlow" x1="20" y1="16" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
       <stop offset="100%" stop-color="#14B8A6" />
     </linearGradient>
   </defs>
+  <path d="M32 3L55 11.5V30.5C55 44.8 45.1 56.2 32 61C18.9 56.2 9 44.8 9 30.5V11.5L32 3Z" fill="url(#favBg)" />
+  <path d="M19 19.5L32 13L45 19.5" stroke="url(#favFlow)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M21.5 23.5H43.5V29.5H28V49H21.5V23.5Z" fill="#2563EB" />
+  <path d="M28 34.5H39.5L37 32L39.2 29.8L45 35.6C45.6 36.2 45.6 37.2 45 37.8L39.2 43.6L37 41.4L39.5 38.9H28V34.5Z" fill="url(#favFlow)" />
+  <circle cx="44" cy="26.5" r="3" fill="#14B8A6" />
 </svg>

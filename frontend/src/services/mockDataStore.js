@@ -5,42 +5,42 @@
 const INITIAL_ACCOUNTS = [
   {
     accountId: 1,
-    accountNumber: 'FC10010001',
-    accountName: 'Primary Savings',
+    accountNumber: 'ACC1000000001',
+    accountName: 'Aarav Primary Savings',
     accountType: 'SAVINGS',
-    balance: 45250.00,
+    balance: 97500.00,
     currencyCode: 'INR',
     accountStatus: 'ACTIVE',
-    openedAt: '2026-06-15T09:30:00'
+    openedAt: '2026-01-05T10:30:00'
   },
   {
     accountId: 2,
-    accountNumber: 'FC10010002',
-    accountName: 'Daily Operational',
+    accountNumber: 'ACC1000000002',
+    accountName: 'Aarav Business Current',
     accountType: 'CURRENT',
-    balance: 112000.00,
+    balance: 150000.00,
     currencyCode: 'INR',
     accountStatus: 'ACTIVE',
-    openedAt: '2026-07-20T11:15:00'
+    openedAt: '2026-01-05T11:00:00'
   }
 ];
 
 const INITIAL_BENEFICIARIES = [
   {
     beneficiaryId: 1,
-    beneficiaryName: 'Diya Patel',
-    beneficiaryAccountNumber: 'FC10020001',
-    nickname: 'Sister',
+    beneficiaryName: 'Priya Patel',
+    beneficiaryAccountNumber: 'ACC1000000003',
+    nickname: 'Priya Personal',
     status: 'ACTIVE',
-    createdAt: '2026-08-01T10:00:00'
+    createdAt: '2026-01-10T10:00:00'
   },
   {
     beneficiaryId: 2,
-    beneficiaryName: 'Vikram Malhotra',
-    beneficiaryAccountNumber: 'FC10030001',
-    nickname: 'Business Partner',
+    beneficiaryName: 'Vikram Singh',
+    beneficiaryAccountNumber: 'ACC1000000007',
+    nickname: 'Vikram Consultant',
     status: 'ACTIVE',
-    createdAt: '2026-08-15T14:30:00'
+    createdAt: '2026-01-13T15:00:00'
   }
 ];
 
@@ -49,14 +49,14 @@ const INITIAL_TRANSACTIONS = [
     transactionId: 101,
     transactionReference: 'TX-20261019-1001',
     transactionType: 'TRANSFER',
-    sourceAccountNumber: 'FC10010001',
-    sourceAccountName: 'Primary Savings',
-    destinationAccountNumber: 'FC10020001',
-    destinationAccountName: 'Diya Patel',
+    sourceAccountNumber: 'ACC1000000001',
+    sourceAccountName: 'Aarav Primary Savings',
+    destinationAccountNumber: 'ACC1000000003',
+    destinationAccountName: 'Priya Patel',
     amount: 1500.00,
     currencyCode: 'INR',
     status: 'COMPLETED',
-    description: 'Simulated utility payment to Diya',
+    description: 'Simulated utility payment to Priya',
     idempotencyKey: 'tx_init_101',
     createdAt: '2026-10-19T14:30:00'
   },
@@ -66,8 +66,8 @@ const INITIAL_TRANSACTIONS = [
     transactionType: 'DEPOSIT',
     sourceAccountNumber: null,
     sourceAccountName: 'System Payroll',
-    destinationAccountNumber: 'FC10010001',
-    destinationAccountName: 'Primary Savings',
+    destinationAccountNumber: 'ACC1000000001',
+    destinationAccountName: 'Aarav Primary Savings',
     amount: 25000.00,
     currencyCode: 'INR',
     status: 'COMPLETED',
@@ -79,10 +79,10 @@ const INITIAL_TRANSACTIONS = [
     transactionId: 103,
     transactionReference: 'TX-20261017-1815',
     transactionType: 'TRANSFER',
-    sourceAccountNumber: 'FC10010001',
-    sourceAccountName: 'Primary Savings',
-    destinationAccountNumber: 'FC10030001',
-    destinationAccountName: 'Vikram Malhotra',
+    sourceAccountNumber: 'ACC1000000001',
+    sourceAccountName: 'Aarav Primary Savings',
+    destinationAccountNumber: 'ACC1000000007',
+    destinationAccountName: 'Vikram Singh',
     amount: 3200.00,
     currencyCode: 'INR',
     status: 'COMPLETED',
@@ -96,10 +96,10 @@ const INITIAL_LEDGER = [
   {
     ledgerEntryId: 501,
     accountId: 1,
-    accountNumber: 'FC10010001',
+    accountNumber: 'ACC1000000001',
     entryType: 'DEBIT',
     amount: 1500.00,
-    runningBalance: 45250.00,
+    runningBalance: 97500.00,
     transactionReference: 'TX-20261019-1001',
     description: 'Virtual transfer debit',
     createdAt: '2026-10-19T14:30:00'
@@ -107,10 +107,10 @@ const INITIAL_LEDGER = [
   {
     ledgerEntryId: 502,
     accountId: 1,
-    accountNumber: 'FC10010001',
+    accountNumber: 'ACC1000000001',
     entryType: 'CREDIT',
     amount: 25000.00,
-    runningBalance: 46750.00,
+    runningBalance: 99000.00,
     transactionReference: 'TX-20261018-0942',
     description: 'Simulated salary credit',
     createdAt: '2026-10-18T09:42:00'

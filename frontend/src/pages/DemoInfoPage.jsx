@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ShieldAlert, KeyRound, UserCheck, ArrowRight, Copy, Check } from 'lucide-react';
+import { ShieldAlert, ArrowRight, Copy, Check } from 'lucide-react';
 
 const DemoInfoPage = () => {
   const [copiedIndex, setCopiedIndex] = React.useState(null);
@@ -8,9 +8,9 @@ const DemoInfoPage = () => {
   const demoUsers = [
     {
       role: 'ADMIN',
-      name: 'Super Admin',
+      name: 'System Administrator',
       email: 'admin@fincore.demo',
-      pass: 'Admin@12345',
+      pass: 'Password@123',
       accounts: 'Administrative Control Account',
       note: 'Full system oversight, user suspension, ledger inspection, and limits management'
     },
@@ -19,40 +19,48 @@ const DemoInfoPage = () => {
       name: 'Aarav Sharma',
       email: 'aarav.sharma@fincore.demo',
       pass: 'Password@123',
-      accounts: 'FC10010001 (Savings: ₹45,250.00), FC10010002 (Current: ₹1,12,000.00)',
+      accounts: 'ACC1000000001 (Savings: ₹97,500.00), ACC1000000002 (Current: ₹1,50,000.00)',
       note: 'Primary demo customer with active beneficiaries and historical transactions'
     },
     {
       role: 'CUSTOMER',
-      name: 'Diya Patel',
-      email: 'diya.patel@fincore.demo',
+      name: 'Priya Patel',
+      email: 'priya.patel@fincore.demo',
       pass: 'Password@123',
-      accounts: 'FC10020001 (Savings: ₹28,400.00)',
-      note: 'Active beneficiary recipient with multiple completed transfers'
+      accounts: 'ACC1000000003 (Savings: ₹70,000.00), ACC1000000004 (Salary: ₹1,00,000.00)',
+      note: 'Active beneficiary recipient with savings and corporate salary accounts'
     },
     {
       role: 'CUSTOMER',
-      name: 'Vikram Malhotra',
-      email: 'vikram.malhotra@fincore.demo',
+      name: 'Rohit Verma',
+      email: 'rohit.verma@fincore.demo',
       pass: 'Password@123',
-      accounts: 'FC10030001 (Current: ₹2,35,000.00)',
-      note: 'High-balance merchant account for business transfer simulations'
+      accounts: 'ACC1000000005 (Savings: ₹50,000.00)',
+      note: 'Standard individual savings customer'
     },
     {
       role: 'CUSTOMER',
       name: 'Ananya Iyer',
       email: 'ananya.iyer@fincore.demo',
       pass: 'Password@123',
-      accounts: 'FC10040001 (Savings: ₹14,800.00)',
-      note: 'Standard customer account'
+      accounts: 'ACC1000000006 (Savings: ₹62,500.00)',
+      note: 'Premium savings demo account'
     },
     {
       role: 'CUSTOMER',
-      name: 'Rohan Mehra',
-      email: 'rohan.mehra@fincore.demo',
+      name: 'Vikram Singh',
+      email: 'vikram.singh@fincore.demo',
       pass: 'Password@123',
-      accounts: 'FC10050001 (Savings: ₹6,500.00 - FROZEN)',
-      note: 'Simulated frozen account to demonstrate transfer rejection safety rules'
+      accounts: 'ACC1000000007 (Current: ₹1,20,000.00)',
+      note: 'Business trading current account for transfer simulations'
+    },
+    {
+      role: 'CUSTOMER',
+      name: 'Sneha Reddy',
+      email: 'sneha.reddy@fincore.demo',
+      pass: 'Password@123',
+      accounts: 'ACC1000000008 (Savings: ₹86,500.00)',
+      note: 'Flexi savings demo account'
     }
   ];
 

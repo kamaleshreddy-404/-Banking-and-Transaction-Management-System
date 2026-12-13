@@ -33,7 +33,7 @@ export const printReceipt = (receipt) => {
       <body>
         <div class="receipt-box">
           <div class="header">
-            <div class="logo">Fin<span>Core</span></div>
+            <div style="display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:4px;"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="32" height="32" fill="none"><path d="M32 3L55 11.5V30.5C55 44.8 45.1 56.2 32 61C18.9 56.2 9 44.8 9 30.5V11.5L32 3Z" fill="#10213A"/><path d="M19 19.5L32 13L45 19.5" stroke="#14B8A6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M21.5 23.5H43.5V29.5H28V49H21.5V23.5Z" fill="#2563EB"/><path d="M28 34.5H39.5L37 32L39.2 29.8L45 35.6L39.2 41.4L37 39.2L39.5 36.7H28V34.5Z" fill="#14B8A6"/></svg><div class="logo">Fin<span>Core</span></div></div>
             <div style="font-size: 12px; color: #64748B; margin-top: 4px;">Simulated Banking Transaction Receipt</div>
             <div class="disclaimer">DEMO BANKING ENVIRONMENT — VIRTUAL MONEY ONLY</div>
           </div>

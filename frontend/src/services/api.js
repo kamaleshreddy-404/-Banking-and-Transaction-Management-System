@@ -38,7 +38,7 @@ function handleMockRequest(config) {
   // Auth: Login
   if (url.includes('/auth/login') && method === 'post') {
     const isAdmin = data.email === 'admin@fincore.demo';
-    const name = isAdmin ? 'Super Admin' : (data.email.includes('priya') ? 'Priya Patel' : (data.email.includes('diya') ? 'Diya Patel' : 'Aarav Sharma'));
+    const name = isAdmin ? 'System Administrator' : (data.email.includes('priya') ? 'Priya Patel' : (data.email.includes('rohit') ? 'Rohit Verma' : (data.email.includes('vikram') ? 'Vikram Singh' : 'Aarav Sharma')));
     const role = isAdmin ? 'ADMIN' : 'CUSTOMER';
     return {
       status: 200,
@@ -116,7 +116,7 @@ function handleMockRequest(config) {
       const accounts = mockStore.getAccounts();
       const newAcc = {
         accountId: accounts.length + 1,
-        accountNumber: `FC100${Math.floor(Math.random() * 90000) + 10000}`,
+        accountNumber: `ACC100000${Math.floor(Math.random() * 9000) + 1000}`,
         accountName: data.accountName || 'Savings Account',
         accountType: data.accountTypeId === 2 ? 'CURRENT' : 'SAVINGS',
         balance: 10000.00,
@@ -244,10 +244,10 @@ function handleMockRequest(config) {
         currencyCode: 'INR',
         transactionType: tx.transactionType || 'TRANSFER',
         status: 'COMPLETED',
-        sourceAccountNumber: tx.sourceAccountNumber || 'FC10010001',
-        sourceAccountName: 'Primary Savings',
-        destinationAccountNumber: tx.destinationAccountNumber || 'FC10020001',
-        destinationAccountName: 'Diya Patel',
+        sourceAccountNumber: tx.sourceAccountNumber || 'ACC1000000001',
+        sourceAccountName: 'Aarav Primary Savings',
+        destinationAccountNumber: tx.destinationAccountNumber || 'ACC1000000003',
+        destinationAccountName: 'Priya Patel',
         description: tx.description || 'Simulated Virtual Fund Transfer',
         runningBalanceAfter: 43750.00,
         timestamp: tx.createdAt || new Date().toISOString()
@@ -373,9 +373,9 @@ function handleMockRequest(config) {
       status: 200,
       data: {
         content: [
-          { userId: 1, fullName: 'Super Admin', email: 'admin@fincore.demo', phone: '+91 99999 00000', roles: ['ADMIN'], accountStatus: 'ACTIVE', createdAt: '2026-06-01T00:00:00' },
-          { userId: 2, fullName: 'Aarav Sharma', email: 'aarav.sharma@fincore.demo', phone: '+91 98765 43210', roles: ['CUSTOMER'], accountStatus: 'ACTIVE', createdAt: '2026-06-15T00:00:00' },
-          { userId: 3, fullName: 'Diya Patel', email: 'diya.patel@fincore.demo', phone: '+91 98765 11111', roles: ['CUSTOMER'], accountStatus: 'ACTIVE', createdAt: '2026-07-01T00:00:00' }
+          { userId: 1, fullName: 'System Administrator', email: 'admin@fincore.demo', phone: '+91 98765 00001', roles: ['ADMIN'], accountStatus: 'ACTIVE', createdAt: '2026-01-01T00:00:00' },
+          { userId: 2, fullName: 'Aarav Sharma', email: 'aarav.sharma@fincore.demo', phone: '+91 98765 11111', roles: ['CUSTOMER'], accountStatus: 'ACTIVE', createdAt: '2026-01-05T10:00:00' },
+          { userId: 3, fullName: 'Priya Patel', email: 'priya.patel@fincore.demo', phone: '+91 98765 22222', roles: ['CUSTOMER'], accountStatus: 'ACTIVE', createdAt: '2026-01-06T11:30:00' }
         ],
         totalElements: 3,
         totalPages: 1
@@ -418,7 +418,7 @@ function handleMockRequest(config) {
       data: {
         content: [
           { auditLogId: 1, action: 'LOGIN_SUCCESS', userId: 2, ipAddress: '127.0.0.1', details: 'Customer authentication successful', createdAt: new Date().toISOString() },
-          { auditLogId: 2, action: 'TRANSFER_EXECUTED', userId: 2, ipAddress: '127.0.0.1', details: 'Transferred ₹1,500.00 to FC10020001', createdAt: new Date().toISOString() }
+          { auditLogId: 2, action: 'TRANSFER_EXECUTED', userId: 2, ipAddress: '127.0.0.1', details: 'Transferred ₹1,500.00 to ACC1000000003', createdAt: new Date().toISOString() }
         ],
         totalElements: 2,
         totalPages: 1

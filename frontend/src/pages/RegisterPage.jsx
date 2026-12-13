@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
+import BrandLogo from '../components/common/BrandLogo';
 import { 
   User, 
   Mail, 
@@ -82,7 +83,7 @@ const RegisterPage = () => {
     <div className="auth-page-container register-container">
       <div className="auth-card auth-card-wide">
         <div className="auth-card-header">
-          <img src="/logo.svg" alt="FinCore Logo" width="48" height="48" />
+          <div className="auth-logo-wrap"><BrandLogo size={52} /></div>
           <h2 className="auth-title">Open a Virtual Bank Account</h2>
           <p className="auth-subtitle">Join FinCore's simulated financial environment</p>
         </div>

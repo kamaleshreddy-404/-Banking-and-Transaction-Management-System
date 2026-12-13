@@ -114,7 +114,7 @@ const AccountManagementPage = () => {
                 <input
                   type="text"
                   className="form-control form-control-sm"
-                  placeholder="e.g. FC10010001, Aarav"
+                  placeholder="e.g. ACC1000000001, Aarav"
                   value={query}
                   onChange={(e) => setQuery(e.target.value)}
                 />

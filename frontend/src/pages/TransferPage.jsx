@@ -254,7 +254,7 @@ const TransferPage = () => {
                   <input
                     type="text"
                     className="form-control"
-                    placeholder="Enter 10-digit virtual account number (e.g. FC10020001)"
+                    placeholder="Enter virtual account number (e.g. ACC1000000003)"
                     value={directAccountNumber}
                     onChange={(e) => setDirectAccountNumber(e.target.value)}
                     required

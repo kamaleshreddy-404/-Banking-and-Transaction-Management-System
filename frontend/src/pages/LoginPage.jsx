@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
+import BrandLogo from '../components/common/BrandLogo';
 import { Lock, Mail, Eye, EyeOff, AlertCircle, ArrowRight, ShieldCheck, UserCheck } from 'lucide-react';
 
 const LoginPage = () => {
@@ -51,7 +52,7 @@ const LoginPage = () => {
     <div className="auth-page-container">
       <div className="auth-card">
         <div className="auth-card-header">
-          <img src="/logo.svg" alt="FinCore Logo" width="48" height="48" />
+          <div className="auth-logo-wrap"><BrandLogo size={52} /></div>
           <h2 className="auth-title">Sign In to FinCore</h2>
           <p className="auth-subtitle">Simulated Online Banking & Financial Portal</p>
         </div>

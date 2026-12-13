@@ -4,6 +4,7 @@ import accountService from '../services/accountService';
 import Badge from '../components/common/Badge';
 import Modal from '../components/common/Modal';
 import LoadingSkeleton from '../components/common/LoadingSkeleton';
+import BrandLogo from '../components/common/BrandLogo';
 import { formatCurrency } from '../utils/currencyFormatter';
 import { formatDateTime } from '../utils/dateFormatter';
 import { generateReceiptPdf } from '../utils/receiptGenerator';
@@ -376,7 +377,7 @@ const TransactionHistoryPage = () => {
         >
           <div className="receipt-view">
             <div className="receipt-header text-center">
-              <img src="/logo.svg" alt="FinCore Logo" width="40" height="40" />
+              <div style={{ display: 'inline-flex', marginBottom: '6px' }}><BrandLogo size={42} /></div>
               <h4>FinCore Banking System</h4>
               <p className="text-muted" style={{ fontSize: '0.8rem' }}>
                 Simulated Core Banking Voucher

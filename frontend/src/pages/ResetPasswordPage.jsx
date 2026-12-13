@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import authService from '../services/authService';
+import BrandLogo from '../components/common/BrandLogo';
 import { Lock, AlertCircle, CheckCircle2, ArrowRight } from 'lucide-react';
 
 const ResetPasswordPage = () => {
@@ -47,7 +48,7 @@ const ResetPasswordPage = () => {
     <div className="auth-page-container">
       <div className="auth-card">
         <div className="auth-card-header">
-          <img src="/logo.svg" alt="FinCore Logo" width="48" height="48" />
+          <div className="auth-logo-wrap"><BrandLogo size={52} /></div>
           <h2 className="auth-title">Reset Your Password</h2>
           <p className="auth-subtitle">Set a secure new password for your account</p>
         </div>

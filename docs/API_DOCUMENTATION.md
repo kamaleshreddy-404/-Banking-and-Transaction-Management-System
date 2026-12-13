@@ -98,7 +98,7 @@ Returns all virtual accounts owned by the authenticated customer.
   [
     {
       "accountId": 1,
-      "accountNumber": "FC10010001",
+      "accountNumber": "ACC1000000001",
       "accountName": "Primary Savings",
       "accountType": "SAVINGS",
       "balance": 45250.00,
@@ -122,12 +122,12 @@ Returns paginated double-entry ledger entries for the specified account.
       {
         "ledgerEntryId": 101,
         "accountId": 1,
-        "accountNumber": "FC10010001",
+        "accountNumber": "ACC1000000001",
         "entryType": "DEBIT",
         "amount": 1500.00,
         "runningBalance": 45250.00,
         "transactionReference": "TX-20261019-1001",
-        "description": "Virtual transfer to Diya Patel",
+        "description": "Virtual transfer to Priya Patel",
         "createdAt": "2026-10-19T14:30:00"
       }
     ],
@@ -152,7 +152,7 @@ Executes an atomic fund transfer between two virtual accounts with row-level pes
   ```json
   {
     "sourceAccountId": 1,
-    "destinationAccountNumber": "FC10020001",
+    "destinationAccountNumber": "ACC1000000003",
     "amount": 2500.00,
     "currencyCode": "INR",
     "description": "Simulated monthly utility settlement"
@@ -164,10 +164,10 @@ Executes an atomic fund transfer between two virtual accounts with row-level pes
     "transactionId": 52,
     "transactionReference": "TX-20261020-0052",
     "transactionType": "TRANSFER",
-    "sourceAccountNumber": "FC10010001",
+    "sourceAccountNumber": "ACC1000000001",
     "sourceAccountName": "Primary Savings",
-    "destinationAccountNumber": "FC10020001",
-    "destinationAccountName": "Diya Patel Savings",
+    "destinationAccountNumber": "ACC1000000003",
+    "destinationAccountName": "Priya Patel Savings",
     "amount": 2500.00,
     "currencyCode": "INR",
     "status": "COMPLETED",

@@ -4,6 +4,7 @@ import { Bell, User, LogOut, Shield, ChevronDown, CheckCheck, Menu } from 'lucid
 import { useAuth } from '../../context/AuthContext';
 import { useNotifications } from '../../context/NotificationContext';
 import { formatRelativeTime } from '../../utils/dateFormatter';
+import BrandLogo from '../common/BrandLogo';
 
 const Navbar = ({ onToggleSidebar }) => {
   const { user, isAdmin, logout } = useAuth();
@@ -45,7 +46,7 @@ const Navbar = ({ onToggleSidebar }) => {
           <Menu size={22} />
         </button>
         <Link to={isAdmin ? '/admin' : '/dashboard'} className="navbar-brand">
-          <img src="/logo.svg" alt="FinCore Shield Logo" className="navbar-logo" />
+          <BrandLogo size={36} className="navbar-logo" />
           <span className="brand-text">FinCore</span>
         </Link>
         <span className="brand-sim-tag">VIRTUAL</span>
